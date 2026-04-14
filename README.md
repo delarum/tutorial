@@ -1,0 +1,34 @@
+- Variables
+- Virtual Environments
+- Data Types
+    - Strings
+    - int and float
+    - list
+    - tuple
+    - dictionaries
+    - set
+    - 
+- Conditional Statements
+     - if
+     - else
+     - elif
+     - and, or, not
+- Loops
+   - for 
+   - while
+- File Handling
+    - Read and write from/to files
+- Regex - regular expressions
+- Webservices
+   - xml
+   - json
+   - Requests
+- APIs
+   - Consume APIs
+- Web scraping
+   - BS4
+   - Selenium
+- OOP
+- Databases
+   - SQL
+   - 
